@@ -13,7 +13,7 @@
 [![Email](https://img.shields.io/badge/Email-rdibbayajyoti@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rdibbayajyoti@gmail.com)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support_my_work-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/dibbayajyotiroy)
 
-<img src="assets/what-i-build.svg" alt="What I work on: AI agents, backend, systems and frontend" width="700">
+<img src="assets/focus-areas.svg" alt="What I work on: AI agents, backend, systems and frontend" width="700">
 
 </div>
 
