@@ -63,12 +63,12 @@ Fixed a false-positive untyped-import diagnostic (PEP 561) in Meta's Python type
 <td width="50%" valign="top">
 <a href="https://fresco.dibbayajyoti.com/"><img src="assets/fresco.jpg" alt="Fresco wallpaper gallery window" width="100%"></a><br>
 <b><a href="https://github.com/DibbayajyotiRoy/Fresco">Fresco</a></b> · Rust, GTK4<br>
-Linux live wallpaper engine. <b>5,400+ users</b> in 115 countries, <b>17k downloads</b>.
+Linux live wallpaper engine. <b>5.8k users</b> in 147 countries, <b>19k downloads</b>.
 </td>
 <td width="50%" valign="top">
 <a href="https://ahtmljs.vercel.app/"><img src="assets/ahtml.jpg" alt="AHTML logo" width="100%"></a><br>
 <b><a href="https://github.com/DibbayajyotiRoy/AHTML">AHTML</a></b> · TypeScript<br>
-Machine-readable HTML: OpenAPI 3.1, JSON-LD, <code>llms.txt</code> and WebMCP from one source. <b>33k+ npm downloads</b>.
+Machine-readable HTML: OpenAPI 3.1, JSON-LD, <code>llms.txt</code> and WebMCP from one source. <b>35k npm downloads</b>.
 </td>
 </tr>
 <tr>
