@@ -87,32 +87,36 @@ AI debugging CLI and MCP server that ranks suspect commits from Git history.
 
 ## Stack
 
+<div align="center">
+
 <table>
 <tr>
-<td><b>Languages</b></td>
-<td><img src="https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=F46623" alt="Rust" height="26"> <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" height="26"> <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" height="26"> <img src="https://img.shields.io/badge/Go-161b22?style=flat-square&logo=go&logoColor=00ADD8" alt="Go" height="26"> <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" height="26"> <img src="https://img.shields.io/badge/SQL-161b22?style=flat-square" alt="SQL" height="26"></td>
+<td align="center"><b>Languages</b></td>
+<td align="center"><img src="https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=F46623" alt="Rust" height="26"> <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" height="26"> <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" height="26"> <img src="https://img.shields.io/badge/Go-161b22?style=flat-square&logo=go&logoColor=00ADD8" alt="Go" height="26"> <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" height="26"> <img src="https://img.shields.io/badge/SQL-161b22?style=flat-square" alt="SQL" height="26"></td>
 </tr>
 <tr>
-<td><b>Backend</b></td>
-<td><img src="https://img.shields.io/badge/Tokio-161b22?style=flat-square&logo=tokio&logoColor=FFFFFF" alt="Tokio" height="26"> <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" height="26"> <img src="https://img.shields.io/badge/Hono-161b22?style=flat-square&logo=hono&logoColor=E36002" alt="Hono" height="26"> <img src="https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" height="26"> <img src="https://img.shields.io/badge/OpenAPI-161b22?style=flat-square&logo=openapiinitiative&logoColor=6BA539" alt="OpenAPI" height="26"> <img src="https://img.shields.io/badge/REST-161b22?style=flat-square" alt="REST" height="26"> <img src="https://img.shields.io/badge/OAuth-161b22?style=flat-square" alt="OAuth" height="26"> <img src="https://img.shields.io/badge/JWT-161b22?style=flat-square&logo=jsonwebtokens&logoColor=FFFFFF" alt="JWT" height="26"></td>
+<td align="center"><b>Backend</b></td>
+<td align="center"><img src="https://img.shields.io/badge/Tokio-161b22?style=flat-square&logo=tokio&logoColor=FFFFFF" alt="Tokio" height="26"> <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" height="26"> <img src="https://img.shields.io/badge/Hono-161b22?style=flat-square&logo=hono&logoColor=E36002" alt="Hono" height="26"> <img src="https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" height="26"> <img src="https://img.shields.io/badge/OpenAPI-161b22?style=flat-square&logo=openapiinitiative&logoColor=6BA539" alt="OpenAPI" height="26"> <img src="https://img.shields.io/badge/REST-161b22?style=flat-square" alt="REST" height="26"> <img src="https://img.shields.io/badge/OAuth-161b22?style=flat-square" alt="OAuth" height="26"> <img src="https://img.shields.io/badge/JWT-161b22?style=flat-square&logo=jsonwebtokens&logoColor=FFFFFF" alt="JWT" height="26"></td>
 </tr>
 <tr>
-<td><b>Data</b></td>
-<td><img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=699ECA" alt="PostgreSQL" height="26"> <img src="https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis" height="26"> <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" height="26"> <img src="https://img.shields.io/badge/MariaDB-161b22?style=flat-square&logo=mariadb&logoColor=C0765A" alt="MariaDB" height="26"> <img src="https://img.shields.io/badge/DynamoDB-161b22?style=flat-square" alt="DynamoDB" height="26"></td>
+<td align="center"><b>Data</b></td>
+<td align="center"><img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=699ECA" alt="PostgreSQL" height="26"> <img src="https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis" height="26"> <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" height="26"> <img src="https://img.shields.io/badge/MariaDB-161b22?style=flat-square&logo=mariadb&logoColor=C0765A" alt="MariaDB" height="26"> <img src="https://img.shields.io/badge/DynamoDB-161b22?style=flat-square" alt="DynamoDB" height="26"></td>
 </tr>
 <tr>
-<td><b>AI and real-time</b></td>
-<td><img src="https://img.shields.io/badge/MCP-161b22?style=flat-square&logo=modelcontextprotocol&logoColor=FFFFFF" alt="MCP" height="26"> <img src="https://img.shields.io/badge/AI_agents-161b22?style=flat-square" alt="AI agents" height="26"> <img src="https://img.shields.io/badge/AWS_Bedrock-161b22?style=flat-square" alt="AWS Bedrock" height="26"> <img src="https://img.shields.io/badge/Pipecat-161b22?style=flat-square" alt="Pipecat" height="26"> <img src="https://img.shields.io/badge/LiveKit-161b22?style=flat-square&logo=livekit&logoColor=FFFFFF" alt="LiveKit" height="26"> <img src="https://img.shields.io/badge/WebRTC-161b22?style=flat-square&logo=webrtc&logoColor=FFFFFF" alt="WebRTC" height="26"></td>
+<td align="center"><b>AI and real-time</b></td>
+<td align="center"><img src="https://img.shields.io/badge/MCP-161b22?style=flat-square&logo=modelcontextprotocol&logoColor=FFFFFF" alt="MCP" height="26"> <img src="https://img.shields.io/badge/AI_agents-161b22?style=flat-square" alt="AI agents" height="26"> <img src="https://img.shields.io/badge/AWS_Bedrock-161b22?style=flat-square" alt="AWS Bedrock" height="26"> <img src="https://img.shields.io/badge/Pipecat-161b22?style=flat-square" alt="Pipecat" height="26"> <img src="https://img.shields.io/badge/LiveKit-161b22?style=flat-square&logo=livekit&logoColor=FFFFFF" alt="LiveKit" height="26"> <img src="https://img.shields.io/badge/WebRTC-161b22?style=flat-square&logo=webrtc&logoColor=FFFFFF" alt="WebRTC" height="26"></td>
 </tr>
 <tr>
-<td><b>Infrastructure</b></td>
-<td><img src="https://img.shields.io/badge/AWS-161b22?style=flat-square" alt="AWS" height="26"> <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" height="26"> <img src="https://img.shields.io/badge/Nginx-161b22?style=flat-square&logo=nginx&logoColor=009639" alt="Nginx" height="26"> <img src="https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" height="26"> <img src="https://img.shields.io/badge/GitHub_Actions-161b22?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" height="26"> <img src="https://img.shields.io/badge/systemd-161b22?style=flat-square" alt="systemd" height="26"></td>
+<td align="center"><b>Infrastructure</b></td>
+<td align="center"><img src="https://img.shields.io/badge/AWS-161b22?style=flat-square" alt="AWS" height="26"> <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" height="26"> <img src="https://img.shields.io/badge/Nginx-161b22?style=flat-square&logo=nginx&logoColor=009639" alt="Nginx" height="26"> <img src="https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" height="26"> <img src="https://img.shields.io/badge/GitHub_Actions-161b22?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" height="26"> <img src="https://img.shields.io/badge/systemd-161b22?style=flat-square" alt="systemd" height="26"></td>
 </tr>
 <tr>
-<td><b>Frontend</b></td>
-<td><img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" height="26"> <img src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" height="26"> <img src="https://img.shields.io/badge/TanStack_Query-161b22?style=flat-square&logo=reactquery&logoColor=FF4154" alt="TanStack Query" height="26"> <img src="https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" height="26"></td>
+<td align="center"><b>Frontend</b></td>
+<td align="center"><img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" height="26"> <img src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" height="26"> <img src="https://img.shields.io/badge/TanStack_Query-161b22?style=flat-square&logo=reactquery&logoColor=FF4154" alt="TanStack Query" height="26"> <img src="https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" height="26"></td>
 </tr>
 </table>
+
+</div>
 
 ---
 
