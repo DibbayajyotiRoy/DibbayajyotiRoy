@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 748 132" width="748" height="132" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="What I work on: AI agents, backend, systems and frontend">
+  <rect width="748" height="132" rx="12" fill="#0d1117"/>
+  <rect x="16" y="16" width="170" height="100" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="32" y="44" font-size="15" font-weight="700" fill="#58a6ff">AI agents</text>
+  <text x="32" y="68" font-size="12.5" fill="#c9d1d9">MCP and WebMCP</text>
+  <text x="32" y="86" font-size="12.5" fill="#c9d1d9">Real-time voice</text>
+  <text x="32" y="104" font-size="12.5" fill="#c9d1d9">Tool integration</text>
+  <rect x="198" y="16" width="170" height="100" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="214" y="44" font-size="15" font-weight="700" fill="#3fb950">Backend</text>
+  <text x="214" y="68" font-size="12.5" fill="#c9d1d9">Distributed services</text>
+  <text x="214" y="86" font-size="12.5" fill="#c9d1d9">PostgreSQL, Redis</text>
+  <text x="214" y="104" font-size="12.5" fill="#c9d1d9">APIs and queues</text>
+  <rect x="380" y="16" width="170" height="100" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="396" y="44" font-size="15" font-weight="700" fill="#f0883e">Systems</text>
+  <text x="396" y="68" font-size="12.5" fill="#c9d1d9">Rust and Tokio</text>
+  <text x="396" y="86" font-size="12.5" fill="#c9d1d9">Linux and Wayland</text>
+  <text x="396" y="104" font-size="12.5" fill="#c9d1d9">Performance</text>
+  <rect x="562" y="16" width="170" height="100" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="578" y="44" font-size="15" font-weight="700" fill="#bc8cff">Frontend</text>
+  <text x="578" y="68" font-size="12.5" fill="#c9d1d9">React and Next.js</text>
+  <text x="578" y="86" font-size="12.5" fill="#c9d1d9">Dashboards</text>
+  <text x="578" y="104" font-size="12.5" fill="#c9d1d9">Tailwind CSS</text>
+</svg>

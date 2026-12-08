@@ -13,111 +13,111 @@
 [![Email](https://img.shields.io/badge/Email-rdibbayajyoti@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rdibbayajyoti@gmail.com)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support_my_work-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/dibbayajyotiroy)
 
+<img src="assets/focus-areas.svg" alt="What I work on: AI agents, backend, systems and frontend" width="700">
+
+</div>
+
+## Working on
+
+<table>
+<tr>
+<td width="72" align="center"><a href="https://spicrawl.com"><img src="assets/spicrawl.png" alt="Spicrawl logo" width="44"></a></td>
+<td><b><a href="https://spicrawl.com">Spicrawl</a></b> · Yupcha Softwares<br>Web scraping API for AI agents. I am the sole engineer: the full product end to end, new features and maintenance.</td>
+<td width="210"><a href="https://spicrawl.com"><img src="assets/spicrawl-app.jpg" alt="Spicrawl: free web scraping API" width="200"></a></td>
+</tr>
+<tr>
+<td align="center"><a href="https://yupcha.com"><img src="assets/yupcha.svg" alt="Yupcha logo" width="44"></a></td>
+<td colspan="2"><b><a href="https://yupcha.com">Yupcha AI Video Interviewer</a></b> · Founding engineering team<br>Rebuilt a slow STT → LLM → TTS pipeline as real-time speech-to-speech (Pipecat, AWS Bedrock Nova Sonic, LiveKit, WebRTC). 100 concurrent live sessions under load test, 300+ REST APIs.</td>
+</tr>
+</table>
+
+## Open source contributions
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/iamd3vil/blobasaur/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/blobasaur.svg" alt="Blobasaur logo" height="40"></a><br>
+<b>Blobasaur</b> · Zerodha<br>
+Redis-protocol blob store on SQLite. Expiry correctness and write-path performance.<br>
+<a href="https://github.com/iamd3vil/blobasaur/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/reductstore/reductstore/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/reductstore.svg" alt="ReductStore logo" height="40"></a><br>
+<b>ReductStore</b><br>
+8 merged PRs in a Rust time-series database: replication compression and observability.<br>
+<a href="https://github.com/reductstore/reductstore/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/facebook/pyrefly/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/pyrefly.svg" alt="Pyrefly logo" height="40"></a><br>
+<b>Meta Pyrefly</b><br>
+Fixed a false-positive untyped-import diagnostic (PEP 561) in Meta's Python type checker.<br>
+<a href="https://github.com/facebook/pyrefly/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
+</td>
+</tr>
+</table>
+
+## Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://fresco.dibbayajyoti.com/"><img src="assets/fresco.jpg" alt="Fresco wallpaper gallery window" width="100%"></a><br>
+<b><a href="https://github.com/DibbayajyotiRoy/Fresco">Fresco</a></b> · Rust, GTK4<br>
+Linux live wallpaper engine. <b>5.8k users</b> in 147 countries, <b>19k downloads</b>.
+</td>
+<td width="50%" valign="top">
+<a href="https://ahtmljs.vercel.app/"><img src="assets/ahtml.jpg" alt="AHTML logo" width="100%"></a><br>
+<b><a href="https://github.com/DibbayajyotiRoy/AHTML">AHTML</a></b> · TypeScript<br>
+Machine-readable HTML: OpenAPI 3.1, JSON-LD, <code>llms.txt</code> and WebMCP from one source. <b>35k npm downloads</b>.
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://royui.dibbayajyoti.com/"><img src="assets/royui.jpg" alt="RoyUI logo" width="100%"></a><br>
+<b><a href="https://github.com/DibbayajyotiRoy/RoyUI">RoyUI</a></b> · React, TypeScript<br>
+Accessible, TypeScript-first React component library on npm.
+</td>
+<td valign="top">
+<a href="https://github.com/DibbayajyotiRoy/WhatBroke"><img src="assets/whatbroke.jpg" alt="WhatBroke terminal demo" width="100%"></a><br>
+<b><a href="https://github.com/DibbayajyotiRoy/WhatBroke">WhatBroke</a></b> · TypeScript, MCP<br>
+AI debugging CLI and MCP server that ranks suspect commits from Git history.
+</td>
+</tr>
+</table>
+
+## Stack
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center"><b>Languages</b></td>
+<td align="center"><img src="https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=F46623" alt="Rust" height="26"> <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" height="26"> <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" height="26"> <img src="https://img.shields.io/badge/Go-161b22?style=flat-square&logo=go&logoColor=00ADD8" alt="Go" height="26"> <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" height="26"> <img src="https://img.shields.io/badge/SQL-161b22?style=flat-square" alt="SQL" height="26"></td>
+</tr>
+<tr>
+<td align="center"><b>Backend</b></td>
+<td align="center"><img src="https://img.shields.io/badge/Tokio-161b22?style=flat-square&logo=tokio&logoColor=FFFFFF" alt="Tokio" height="26"> <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" height="26"> <img src="https://img.shields.io/badge/Hono-161b22?style=flat-square&logo=hono&logoColor=E36002" alt="Hono" height="26"> <img src="https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" height="26"> <img src="https://img.shields.io/badge/OpenAPI-161b22?style=flat-square&logo=openapiinitiative&logoColor=6BA539" alt="OpenAPI" height="26"> <img src="https://img.shields.io/badge/REST-161b22?style=flat-square" alt="REST" height="26"> <img src="https://img.shields.io/badge/OAuth-161b22?style=flat-square" alt="OAuth" height="26"> <img src="https://img.shields.io/badge/JWT-161b22?style=flat-square&logo=jsonwebtokens&logoColor=FFFFFF" alt="JWT" height="26"></td>
+</tr>
+<tr>
+<td align="center"><b>Data</b></td>
+<td align="center"><img src="https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=699ECA" alt="PostgreSQL" height="26"> <img src="https://img.shields.io/badge/Redis-161b22?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis" height="26"> <img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" height="26"> <img src="https://img.shields.io/badge/MariaDB-161b22?style=flat-square&logo=mariadb&logoColor=C0765A" alt="MariaDB" height="26"> <img src="https://img.shields.io/badge/DynamoDB-161b22?style=flat-square" alt="DynamoDB" height="26"></td>
+</tr>
+<tr>
+<td align="center"><b>AI and real-time</b></td>
+<td align="center"><img src="https://img.shields.io/badge/MCP-161b22?style=flat-square&logo=modelcontextprotocol&logoColor=FFFFFF" alt="MCP" height="26"> <img src="https://img.shields.io/badge/AI_agents-161b22?style=flat-square" alt="AI agents" height="26"> <img src="https://img.shields.io/badge/AWS_Bedrock-161b22?style=flat-square" alt="AWS Bedrock" height="26"> <img src="https://img.shields.io/badge/Pipecat-161b22?style=flat-square" alt="Pipecat" height="26"> <img src="https://img.shields.io/badge/LiveKit-161b22?style=flat-square&logo=livekit&logoColor=FFFFFF" alt="LiveKit" height="26"> <img src="https://img.shields.io/badge/WebRTC-161b22?style=flat-square&logo=webrtc&logoColor=FFFFFF" alt="WebRTC" height="26"></td>
+</tr>
+<tr>
+<td align="center"><b>Infrastructure</b></td>
+<td align="center"><img src="https://img.shields.io/badge/AWS-161b22?style=flat-square" alt="AWS" height="26"> <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" height="26"> <img src="https://img.shields.io/badge/Nginx-161b22?style=flat-square&logo=nginx&logoColor=009639" alt="Nginx" height="26"> <img src="https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" height="26"> <img src="https://img.shields.io/badge/GitHub_Actions-161b22?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" height="26"> <img src="https://img.shields.io/badge/systemd-161b22?style=flat-square" alt="systemd" height="26"></td>
+</tr>
+<tr>
+<td align="center"><b>Frontend</b></td>
+<td align="center"><img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" height="26"> <img src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" height="26"> <img src="https://img.shields.io/badge/TanStack_Query-161b22?style=flat-square&logo=reactquery&logoColor=FF4154" alt="TanStack Query" height="26"> <img src="https://img.shields.io/badge/Tailwind_CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" height="26"></td>
+</tr>
+</table>
+
 </div>
 
 ---
 
-## About
-
-I build and ship production software across the stack, with a focus on **backend systems, real-time AI, developer infrastructure, and Rust**.
-
-Currently working on production systems involving:
-
-- ⚙️ **Backend & distributed systems** — service-oriented architectures, PostgreSQL, Redis, REST APIs, queues, and production infrastructure
-- 🤖 **AI infrastructure** — real-time voice agents, LLM systems, MCP, and agent-native software
-- 🦀 **Rust & systems engineering** — async systems, open-source infrastructure, Linux, and performance-sensitive software
-- 🌐 **Developer infrastructure** — APIs, OpenAPI, WebMCP, debugging tools, and machine-readable software
-
-I care about understanding systems end to end — from **architecture and data flow to performance, deployment, and failure modes**.
-
----
-
-## What I Build
-
-```text
-AI Agents
-    │
-    ├── MCP / WebMCP
-    ├── Real-time Voice
-    └── Tool & API Integration
-             │
-             ▼
-      Backend Infrastructure
-             │
-    ├── Distributed Services
-    ├── PostgreSQL / Redis
-    ├── APIs / Queues
-    └── Observability
-             │
-             ▼
-       Systems Engineering
-             │
-    ├── Rust / Tokio
-    ├── Linux / Wayland
-    └── Performance
-```
-
-### Selected Work
-
-**Yupcha AI Interviewer** — Re-architected an AI video interviewer from a high-latency STT → LLM → TTS pipeline into real-time speech-to-speech using Python, Pipecat, AWS Bedrock Nova Sonic, LiveKit, and WebRTC. Designed the service architecture to support 100 concurrent live sessions, with asynchronous LLM scoring decoupled from live sessions. :chatgpt-content-reference{index="0"}
-
-**AHTML** — Created a machine-readable HTML standard that generates OpenAPI 3.1, JSON-LD, `llms.txt`, and WebMCP from a single source. Published 9 npm packages with 25k+ combined downloads. :chatgpt-content-reference{index="1"}
-
-**Kasauti** — Built an AI-powered assessment platform where an LLM authors questions, runs timed exams, auto-grades submissions, and provides per-topic analytics. Exposed the platform through MCP so agents can create exams, grade submissions, and generate targeted follow-up exams from weak areas. :chatgpt-content-reference{index="2"}
-
-**Fresco** — Built and maintain an open-source Linux live wallpaper engine in Rust with a native GTK4 interface and optimized async playback pipeline. Reached 1,713 users across 115 countries and 5,695 downloads. :chatgpt-content-reference{index="3"}
-
-**WhatBroke** — Built an AI debugging CLI and MCP server that packages crash context and uses Git history to identify suspect commits across multiple test runners. :chatgpt-content-reference{index="4"}
-
----
-
-## Open Source
-
-I actively contribute to production open-source projects, particularly in Rust.
-
-- **ReductStore** — merged 8 PRs into a production Rust time-series database, including replication compression and observability work.
-- **Meta Pyrefly** — fixed a false-positive Python type-checker diagnostic involving PEP 561 submodule handling.
-
----
-
-## Stack
-
-**Languages**
-
-`Rust` `TypeScript` `JavaScript` `Go` `Python` `SQL`
-
-**Backend & Systems**
-
-`Tokio` `Node.js` `Hono` `FastAPI` `REST` `OpenAPI` `OAuth` `JWT`
-
-**Data**
-
-`PostgreSQL` `Redis` `MongoDB` `DynamoDB` `MariaDB`
-
-**AI / Real-time**
-
-`AWS Bedrock` `MCP` `AI Agents` `Pipecat` `LiveKit` `WebRTC`
-
-**Infrastructure**
-
-`AWS` `Docker` `Nginx` `Linux` `GitHub Actions` `CI/CD` `Systemd`
-
-**Frontend**
-
-`React` `Next.js` `TanStack Query` `Tailwind CSS`
-
----
-
-## Support My Open-Source Work
-
-If my projects save you time, consider supporting their development. It funds maintenance, releases and new tools.
-
-[☕ Sponsor me on Ko-fi](https://ko-fi.com/dibbayajyotiroy)
-
----
-
-## Currently Interested In
-
-**Agent-native software · distributed systems · Rust infrastructure · real-time AI · developer tools · systems performance**
-
-If you're building something technically difficult, I'm interested.
+If my projects save you time, you can [sponsor me on Ko-fi](https://ko-fi.com/dibbayajyotiroy). If you're building something technically difficult, I'm interested.
