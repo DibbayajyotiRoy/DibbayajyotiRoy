@@ -29,10 +29,6 @@
 <td align="center"><a href="https://yupcha.com"><img src="assets/yupcha.svg" alt="Yupcha logo" width="44"></a></td>
 <td colspan="2"><b><a href="https://yupcha.com">Yupcha AI Video Interviewer</a></b> · Founding engineering team<br>Rebuilt a slow STT → LLM → TTS pipeline as real-time speech-to-speech (Pipecat, AWS Bedrock Nova Sonic, LiveKit, WebRTC). 100 concurrent live sessions under load test, 300+ REST APIs.</td>
 </tr>
-<tr>
-<td align="center"><a href="https://exylion.com"><img src="assets/exylion.svg" alt="Exylion logo" width="44"></a></td>
-<td colspan="2"><b><a href="https://exylion.com">Exylion</a></b> · Full stack developer (contract)<br>Donna, AI time tracking and billing for law firms: LLM billing classification and integrations with 4 legal practice systems.</td>
-</tr>
 </table>
 
 ## Projects
