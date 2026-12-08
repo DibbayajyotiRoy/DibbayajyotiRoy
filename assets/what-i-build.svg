@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 132" width="720" height="132" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="What I build: AI agents on top of backend infrastructure on top of systems engineering">
+  <rect width="720" height="132" rx="12" fill="#0d1117"/>
+  <g fill="#161b22" stroke="#30363d">
+    <rect x="16" y="16" width="208" height="100" rx="8"/>
+    <rect x="256" y="16" width="208" height="100" rx="8"/>
+    <rect x="496" y="16" width="208" height="100" rx="8"/>
+  </g>
+  <g fill="none" stroke="#8b949e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M230 66h20m-6-6 6 6-6 6M470 66h20m-6-6 6 6-6 6"/>
+  </g>
+  <g font-size="15" font-weight="700">
+    <text x="32" y="44" fill="#58a6ff">AI agents</text>
+    <text x="272" y="44" fill="#3fb950">Backend infrastructure</text>
+    <text x="512" y="44" fill="#f0883e">Systems engineering</text>
+  </g>
+  <g font-size="12.5" fill="#c9d1d9">
+    <text x="32" y="68">MCP and WebMCP</text>
+    <text x="32" y="86">Real-time voice</text>
+    <text x="32" y="104">Tool and API integration</text>
+    <text x="272" y="68">Distributed services</text>
+    <text x="272" y="86">PostgreSQL, Redis, queues</text>
+    <text x="272" y="104">APIs and observability</text>
+    <text x="512" y="68">Rust and Tokio</text>
+    <text x="512" y="86">Linux and Wayland</text>
+    <text x="512" y="104">Performance</text>
+  </g>
+</svg>

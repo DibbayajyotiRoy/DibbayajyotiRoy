@@ -13,111 +13,91 @@
 [![Email](https://img.shields.io/badge/Email-rdibbayajyoti@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rdibbayajyoti@gmail.com)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support_my_work-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/dibbayajyotiroy)
 
+<img src="assets/what-i-build.svg" alt="What I build: AI agents, on backend infrastructure, on systems engineering" width="640">
+
 </div>
 
----
+## Working on
 
-## About
+<table>
+<tr>
+<td width="72" align="center"><a href="https://spicrawl.com"><img src="assets/spicrawl.png" alt="Spicrawl logo" width="44"></a></td>
+<td><b><a href="https://spicrawl.com">Spicrawl</a></b> · Yupcha Softwares<br>Web scraping API for AI agents. I am the sole engineer: the full product end to end, new features and maintenance.</td>
+<td width="210"><a href="https://spicrawl.com"><img src="assets/spicrawl-app.jpg" alt="Spicrawl: free web scraping API" width="200"></a></td>
+</tr>
+<tr>
+<td align="center"><a href="https://yupcha.com"><img src="assets/yupcha.svg" alt="Yupcha logo" width="44"></a></td>
+<td colspan="2"><b><a href="https://yupcha.com">Yupcha AI Video Interviewer</a></b> · Founding engineering team<br>Rebuilt a slow STT → LLM → TTS pipeline as real-time speech-to-speech (Pipecat, AWS Bedrock Nova Sonic, LiveKit, WebRTC). 100 concurrent live sessions under load test, 300+ REST APIs.</td>
+</tr>
+<tr>
+<td align="center"><a href="https://exylion.com"><img src="assets/exylion.svg" alt="Exylion logo" width="44"></a></td>
+<td colspan="2"><b><a href="https://exylion.com">Exylion</a></b> · Full stack developer (contract)<br>Donna, AI time tracking and billing for law firms: LLM billing classification and integrations with 4 legal practice systems.</td>
+</tr>
+</table>
 
-I build and ship production software across the stack, with a focus on **backend systems, real-time AI, developer infrastructure, and Rust**.
+## Projects
 
-Currently working on production systems involving:
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://fresco.dibbayajyoti.com/"><img src="assets/fresco.jpg" alt="Fresco wallpaper gallery window" width="100%"></a><br>
+<b><a href="https://github.com/DibbayajyotiRoy/Fresco">Fresco</a></b> · Rust, GTK4<br>
+Linux live wallpaper engine. <b>5,400+ users</b> in 115 countries, <b>17k downloads</b>.
+</td>
+<td width="50%" valign="top">
+<a href="https://ahtmljs.vercel.app/"><img src="assets/ahtml.jpg" alt="AHTML logo" width="100%"></a><br>
+<b><a href="https://github.com/DibbayajyotiRoy/AHTML">AHTML</a></b> · TypeScript<br>
+Machine-readable HTML: OpenAPI 3.1, JSON-LD, <code>llms.txt</code> and WebMCP from one source. <b>33k+ npm downloads</b>.
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://royui.dibbayajyoti.com/"><img src="assets/royui.jpg" alt="RoyUI logo" width="100%"></a><br>
+<b><a href="https://github.com/DibbayajyotiRoy/RoyUI">RoyUI</a></b> · React, TypeScript<br>
+Accessible, TypeScript-first React component library on npm.
+</td>
+<td valign="top">
+<a href="https://github.com/DibbayajyotiRoy/WhatBroke"><img src="assets/whatbroke.jpg" alt="WhatBroke terminal demo" width="100%"></a><br>
+<b><a href="https://github.com/DibbayajyotiRoy/WhatBroke">WhatBroke</a></b> · TypeScript, MCP<br>
+AI debugging CLI and MCP server that ranks suspect commits from Git history.
+</td>
+</tr>
+</table>
 
-- ⚙️ **Backend & distributed systems** — service-oriented architectures, PostgreSQL, Redis, REST APIs, queues, and production infrastructure
-- 🤖 **AI infrastructure** — real-time voice agents, LLM systems, MCP, and agent-native software
-- 🦀 **Rust & systems engineering** — async systems, open-source infrastructure, Linux, and performance-sensitive software
-- 🌐 **Developer infrastructure** — APIs, OpenAPI, WebMCP, debugging tools, and machine-readable software
+## Open source contributions
 
-I care about understanding systems end to end — from **architecture and data flow to performance, deployment, and failure modes**.
-
----
-
-## What I Build
-
-```text
-AI Agents
-    │
-    ├── MCP / WebMCP
-    ├── Real-time Voice
-    └── Tool & API Integration
-             │
-             ▼
-      Backend Infrastructure
-             │
-    ├── Distributed Services
-    ├── PostgreSQL / Redis
-    ├── APIs / Queues
-    └── Observability
-             │
-             ▼
-       Systems Engineering
-             │
-    ├── Rust / Tokio
-    ├── Linux / Wayland
-    └── Performance
-```
-
-### Selected Work
-
-**Yupcha AI Interviewer** — Re-architected an AI video interviewer from a high-latency STT → LLM → TTS pipeline into real-time speech-to-speech using Python, Pipecat, AWS Bedrock Nova Sonic, LiveKit, and WebRTC. Designed the service architecture to support 100 concurrent live sessions, with asynchronous LLM scoring decoupled from live sessions. :chatgpt-content-reference{index="0"}
-
-**AHTML** — Created a machine-readable HTML standard that generates OpenAPI 3.1, JSON-LD, `llms.txt`, and WebMCP from a single source. Published 9 npm packages with 25k+ combined downloads. :chatgpt-content-reference{index="1"}
-
-**Kasauti** — Built an AI-powered assessment platform where an LLM authors questions, runs timed exams, auto-grades submissions, and provides per-topic analytics. Exposed the platform through MCP so agents can create exams, grade submissions, and generate targeted follow-up exams from weak areas. :chatgpt-content-reference{index="2"}
-
-**Fresco** — Built and maintain an open-source Linux live wallpaper engine in Rust with a native GTK4 interface and optimized async playback pipeline. Reached 1,713 users across 115 countries and 5,695 downloads. :chatgpt-content-reference{index="3"}
-
-**WhatBroke** — Built an AI debugging CLI and MCP server that packages crash context and uses Git history to identify suspect commits across multiple test runners. :chatgpt-content-reference{index="4"}
-
----
-
-## Open Source
-
-I actively contribute to production open-source projects, particularly in Rust.
-
-- **ReductStore** — merged 8 PRs into a production Rust time-series database, including replication compression and observability work.
-- **Meta Pyrefly** — fixed a false-positive Python type-checker diagnostic involving PEP 561 submodule handling.
-
----
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/iamd3vil/blobasaur/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/blobasaur.svg" alt="Blobasaur logo" height="40"></a><br>
+<b>Blobasaur</b> · Zerodha<br>
+Redis-protocol blob store on SQLite. Expiry correctness and write-path performance.<br>
+<a href="https://github.com/iamd3vil/blobasaur/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/reductstore/reductstore/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/reductstore.svg" alt="ReductStore logo" height="40"></a><br>
+<b>ReductStore</b><br>
+8 merged PRs in a Rust time-series database: replication compression and observability.<br>
+<a href="https://github.com/reductstore/reductstore/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/facebook/pyrefly/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/pyrefly.svg" alt="Pyrefly logo" height="40"></a><br>
+<b>Meta Pyrefly</b><br>
+Fixed a false-positive untyped-import diagnostic (PEP 561) in Meta's Python type checker.<br>
+<a href="https://github.com/facebook/pyrefly/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
+</td>
+</tr>
+</table>
 
 ## Stack
 
-**Languages**
-
-`Rust` `TypeScript` `JavaScript` `Go` `Python` `SQL`
-
-**Backend & Systems**
-
-`Tokio` `Node.js` `Hono` `FastAPI` `REST` `OpenAPI` `OAuth` `JWT`
-
-**Data**
-
-`PostgreSQL` `Redis` `MongoDB` `DynamoDB` `MariaDB`
-
-**AI / Real-time**
-
-`AWS Bedrock` `MCP` `AI Agents` `Pipecat` `LiveKit` `WebRTC`
-
-**Infrastructure**
-
-`AWS` `Docker` `Nginx` `Linux` `GitHub Actions` `CI/CD` `Systemd`
-
-**Frontend**
-
-`React` `Next.js` `TanStack Query` `Tailwind CSS`
+**Languages:** Rust, TypeScript, JavaScript, Go, Python, SQL<br>
+**Backend:** Tokio, Node.js, Hono, FastAPI, REST, OpenAPI, OAuth, JWT<br>
+**Data:** PostgreSQL, Redis, MongoDB, DynamoDB, MariaDB<br>
+**AI and real-time:** AWS Bedrock, MCP, AI agents, Pipecat, LiveKit, WebRTC<br>
+**Infrastructure:** AWS, Docker, Nginx, Linux, GitHub Actions, systemd<br>
+**Frontend:** React, Next.js, TanStack Query, Tailwind CSS
 
 ---
 
-## Support My Open-Source Work
-
-If my projects save you time, consider supporting their development. It funds maintenance, releases and new tools.
-
-[☕ Sponsor me on Ko-fi](https://ko-fi.com/dibbayajyotiroy)
-
----
-
-## Currently Interested In
-
-**Agent-native software · distributed systems · Rust infrastructure · real-time AI · developer tools · systems performance**
-
-If you're building something technically difficult, I'm interested.
+If my projects save you time, you can [sponsor me on Ko-fi](https://ko-fi.com/dibbayajyotiroy). If you're building something technically difficult, I'm interested.
