@@ -31,6 +31,31 @@
 </tr>
 </table>
 
+## Open source contributions
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/iamd3vil/blobasaur/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/blobasaur.svg" alt="Blobasaur logo" height="40"></a><br>
+<b>Blobasaur</b> · Zerodha<br>
+Redis-protocol blob store on SQLite. Expiry correctness and write-path performance.<br>
+<a href="https://github.com/iamd3vil/blobasaur/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/reductstore/reductstore/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/reductstore.svg" alt="ReductStore logo" height="40"></a><br>
+<b>ReductStore</b><br>
+8 merged PRs in a Rust time-series database: replication compression and observability.<br>
+<a href="https://github.com/reductstore/reductstore/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
+</td>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/facebook/pyrefly/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/pyrefly.svg" alt="Pyrefly logo" height="40"></a><br>
+<b>Meta Pyrefly</b><br>
+Fixed a false-positive untyped-import diagnostic (PEP 561) in Meta's Python type checker.<br>
+<a href="https://github.com/facebook/pyrefly/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
+</td>
+</tr>
+</table>
+
 ## Projects
 
 <table>
@@ -60,39 +85,16 @@ AI debugging CLI and MCP server that ranks suspect commits from Git history.
 </tr>
 </table>
 
-## Open source contributions
-
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-<a href="https://github.com/iamd3vil/blobasaur/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/blobasaur.svg" alt="Blobasaur logo" height="40"></a><br>
-<b>Blobasaur</b> · Zerodha<br>
-Redis-protocol blob store on SQLite. Expiry correctness and write-path performance.<br>
-<a href="https://github.com/iamd3vil/blobasaur/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
-</td>
-<td width="33%" align="center" valign="top">
-<a href="https://github.com/reductstore/reductstore/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/reductstore.svg" alt="ReductStore logo" height="40"></a><br>
-<b>ReductStore</b><br>
-8 merged PRs in a Rust time-series database: replication compression and observability.<br>
-<a href="https://github.com/reductstore/reductstore/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
-</td>
-<td width="33%" align="center" valign="top">
-<a href="https://github.com/facebook/pyrefly/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/pyrefly.svg" alt="Pyrefly logo" height="40"></a><br>
-<b>Meta Pyrefly</b><br>
-Fixed a false-positive untyped-import diagnostic (PEP 561) in Meta's Python type checker.<br>
-<a href="https://github.com/facebook/pyrefly/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
-</td>
-</tr>
-</table>
-
 ## Stack
 
-**Languages:** Rust, TypeScript, JavaScript, Go, Python, SQL<br>
-**Backend:** Tokio, Node.js, Hono, FastAPI, REST, OpenAPI, OAuth, JWT<br>
-**Data:** PostgreSQL, Redis, MongoDB, DynamoDB, MariaDB<br>
-**AI and real-time:** AWS Bedrock, MCP, AI agents, Pipecat, LiveKit, WebRTC<br>
-**Infrastructure:** AWS, Docker, Nginx, Linux, GitHub Actions, systemd<br>
-**Frontend:** React, Next.js, TanStack Query, Tailwind CSS
+**Languages:** <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" height="24"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" height="24"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" height="24"> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" height="24"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" height="24"><br>
+**Backend:** <img src="https://img.shields.io/badge/Tokio-000000?style=flat-square&logo=tokio&logoColor=white" alt="Tokio" height="24"> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" height="24"> <img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" alt="Hono" height="24"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" height="24"> <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white" alt="OpenAPI" height="24"> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" height="24"><br>
+**Data:** <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" height="24"> <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white" alt="Redis" height="24"> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" height="24"> <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB" height="24"><br>
+**AI and real-time:** <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP" height="24"> <img src="https://img.shields.io/badge/LiveKit-000000?style=flat-square&logo=livekit&logoColor=white" alt="LiveKit" height="24"> <img src="https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white" alt="WebRTC" height="24"><br>
+**Infrastructure:** <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" height="24"> <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" height="24"> <img src="https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=white" alt="Linux" height="24"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" height="24"><br>
+**Frontend:** <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React" height="24"> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" height="24"> <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack Query" height="24"> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=black" alt="Tailwind CSS" height="24">
+
+**Also:** SQL, REST, OAuth, AWS (Bedrock, DynamoDB), Pipecat, AI agents, systemd
 
 ---
 
