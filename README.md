@@ -35,23 +35,31 @@
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top">
+<td width="50%" align="center" valign="top">
 <a href="https://github.com/iamd3vil/blobasaur/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/blobasaur.svg" alt="Blobasaur logo" height="40"></a><br>
 <b>Blobasaur</b> · Zerodha<br>
 Redis-protocol blob store on SQLite. Expiry correctness and write-path performance.<br>
 <a href="https://github.com/iamd3vil/blobasaur/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
 </td>
-<td width="33%" align="center" valign="top">
+<td width="50%" align="center" valign="top">
 <a href="https://github.com/reductstore/reductstore/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/reductstore.svg" alt="ReductStore logo" height="40"></a><br>
 <b>ReductStore</b><br>
 8 merged PRs in a Rust time-series database: replication compression and observability.<br>
 <a href="https://github.com/reductstore/reductstore/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
 </td>
-<td width="33%" align="center" valign="top">
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
 <a href="https://github.com/facebook/pyrefly/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/pyrefly.svg" alt="Pyrefly logo" height="40"></a><br>
 <b>Meta Pyrefly</b><br>
 Fixed a false-positive untyped-import diagnostic (PEP 561) in Meta's Python type checker.<br>
 <a href="https://github.com/facebook/pyrefly/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/agentrail-co/software-factory/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/agentrail.png" alt="Agentrail logo" height="40"></a><br>
+<b>Agentrail</b><br>
+Local-first software factory for AI coding agents. Added the Aider and goose harness drivers and mappers.<br>
+<a href="https://github.com/agentrail-co/software-factory/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
 </td>
 </tr>
 </table>
