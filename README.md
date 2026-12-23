@@ -6,12 +6,12 @@
 
 *I build production systems where software, AI agents, and infrastructure meet.*
 
-[![Profile Views](https://komarev.com/ghpvc/?username=DibbayajyotiRoy&color=blue&style=flat-square)](https://github.com/DibbayajyotiRoy)
-[![Portfolio](https://img.shields.io/badge/Portfolio-dibbayajyoti.com-black?style=flat-square&logo=vercel)](https://dibbayajyoti.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-dibbayajyoti--roy-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/dibbayajyoti-roy/)
-[![X](https://img.shields.io/badge/X-@dibbayajyoti-000000?style=flat-square&logo=x)](https://x.com/dibbayajyoti)
-[![Email](https://img.shields.io/badge/Email-rdibbayajyoti@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:rdibbayajyoti@gmail.com)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support_my_work-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/dibbayajyotiroy)
+[![Profile Views](https://komarev.com/ghpvc/?username=DibbayajyotiRoy&color=blue&style=flat-square&utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy)](https://github.com/DibbayajyotiRoy?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy)
+[![Portfolio](https://img.shields.io/badge/Portfolio-dibbayajyoti.com-black?style=flat-square&logo=vercel&utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy)](https://dibbayajyoti.com?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-dibbayajyoti--roy-0A66C2?style=flat-square&logo=linkedin&utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy)](https://linkedin.com/in/dibbayajyoti-roy/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy)
+[![X](https://img.shields.io/badge/X-@dibbayajyoti-000000?style=flat-square&logo=x&utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy)](https://x.com/dibbayajyoti?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy)
+[![Email](https://img.shields.io/badge/Email-rdibbayajyoti@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white&utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy)](mailto:rdibbayajyoti@gmail.com)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support_my_work-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white&utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy)](https://ko-fi.com/dibbayajyotiroy?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy)
 
 <img src="assets/focus-areas.svg" alt="What I work on: AI agents, backend, systems and frontend" width="700">
 
@@ -26,8 +26,9 @@
 <td width="210"><a href="https://spicrawl.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/spicrawl-app.jpg" alt="Spicrawl: free web scraping API" width="200"></a></td>
 </tr>
 <tr>
-<td align="center"><a href="https://yupcha.com"><img src="assets/yupcha.svg" alt="Yupcha logo" width="44"></a></td>
-<td colspan="2"><b><a href="https://yupcha.com/interviewer">Yupcha AI Video Interviewer</a></b> · Founding engineering team<br>Rebuilt a slow STT → LLM → TTS pipeline as real-time speech-to-speech (Pipecat, AWS Bedrock Nova Sonic, LiveKit, WebRTC). 100 concurrent live sessions under load test, 300+ REST APIs.</td>
+<td align="center"><a href="https://yupcha.com?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/yupcha.svg" alt="Yupcha logo" width="44"></a></td>
+<td><b><a href="https://yupcha.com/interviewer?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">Yupcha AI Video Interviewer</a></b> · Founding engineering team<br>Rebuilt a slow STT → LLM → TTS pipeline as real-time speech-to-speech (Pipecat, AWS Bedrock Nova Sonic, LiveKit, WebRTC). 100 concurrent live sessions under load test, 300+ REST APIs.</td>
+<td width="210"><a href="https://yupcha.com/interviewer?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/yupcha-interviewer.jpg" alt="Yupcha Interviewer: AI voice interviews that screen candidates at scale" width="200"></a></td>
 </tr>
 </table>
 
@@ -36,16 +37,16 @@
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/iamd3vil/blobasaur"><img src="assets/blobasaur.svg" alt="Blobasaur logo" height="40"></a><br>
+<a href="https://github.com/iamd3vil/blobasaur?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/blobasaur.svg" alt="Blobasaur logo" height="40"></a><br>
 <b>Blobasaur</b> · Zerodha<br>
 Redis-protocol blob store on SQLite. Expiry correctness and write-path performance.<br>
-<a href="https://github.com/iamd3vil/blobasaur/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
+<a href="https://github.com/iamd3vil/blobasaur/pulls?q=is%3Apr+author%3ADibbayajyotiRoy&utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">My pull requests</a>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://www.reduct.store/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/reductstore.svg" alt="ReductStore logo" height="40"></a><br>
 <b>ReductStore</b><br>
 Time-series database for robotics and industrial IoT, built in Rust by a German company.<br>
-<a href="https://github.com/reductstore/reductstore/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
+<a href="https://github.com/reductstore/reductstore/pulls?q=is%3Apr+author%3ADibbayajyotiRoy&utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">My pull requests</a>
 </td>
 </tr>
 <tr>
@@ -53,13 +54,13 @@ Time-series database for robotics and industrial IoT, built in Rust by a German 
 <a href="https://pyrefly.org/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/pyrefly.svg" alt="Pyrefly logo" height="40"></a><br>
 <b>Meta Pyrefly</b><br>
 Meta's fast Python type checker and language server, written in Rust.<br>
-<a href="https://github.com/facebook/pyrefly/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
+<a href="https://github.com/facebook/pyrefly/pulls?q=is%3Apr+author%3ADibbayajyotiRoy&utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">My pull requests</a>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://agentrail.co/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/agentrail.png" alt="Agentrail logo" height="40"></a><br>
 <b>Agentrail</b><br>
 Local-first software factory for AI coding agents. Added the Aider and goose harness drivers and mappers.<br>
-<a href="https://github.com/agentrail-co/software-factory/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
+<a href="https://github.com/agentrail-co/software-factory/pulls?q=is%3Apr+author%3ADibbayajyotiRoy&utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">My pull requests</a>
 </td>
 </tr>
 </table>
@@ -69,25 +70,25 @@ Local-first software factory for AI coding agents. Added the Aider and goose har
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://fresco.dibbayajyoti.com/"><img src="assets/fresco.jpg" alt="Fresco wallpaper gallery window" width="100%"></a><br>
-<b><a href="https://github.com/DibbayajyotiRoy/Fresco">Fresco</a></b> · Rust, GTK4<br>
+<a href="https://fresco.dibbayajyoti.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/fresco.jpg" alt="Fresco wallpaper gallery window" width="100%"></a><br>
+<b><a href="https://github.com/DibbayajyotiRoy/Fresco?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">Fresco</a></b> · Rust, GTK4<br>
 Linux live wallpaper engine. <b>6.7k users</b> in 151 countries, <b>21k downloads</b>.
 </td>
 <td width="50%" valign="top">
-<a href="https://ahtmljs.vercel.app/"><img src="assets/ahtml.jpg" alt="AHTML logo" width="100%"></a><br>
-<b><a href="https://github.com/DibbayajyotiRoy/AHTML">AHTML</a></b> · TypeScript<br>
+<a href="https://ahtmljs.vercel.app/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/ahtml.jpg" alt="AHTML logo" width="100%"></a><br>
+<b><a href="https://github.com/DibbayajyotiRoy/AHTML?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">AHTML</a></b> · TypeScript<br>
 Machine-readable HTML: OpenAPI 3.1, JSON-LD, <code>llms.txt</code> and WebMCP from one source. <b>45k npm downloads</b>.
 </td>
 </tr>
 <tr>
 <td valign="top">
-<a href="https://royui.dibbayajyoti.com/"><img src="assets/royui.jpg" alt="RoyUI logo" width="100%"></a><br>
-<b><a href="https://github.com/DibbayajyotiRoy/RoyUI">RoyUI</a></b> · React, TypeScript<br>
+<a href="https://royui.dibbayajyoti.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/royui.jpg" alt="RoyUI logo" width="100%"></a><br>
+<b><a href="https://github.com/DibbayajyotiRoy/RoyUI?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">RoyUI</a></b> · React, TypeScript<br>
 Accessible, TypeScript-first React component library. <b>5.3k npm downloads</b>.
 </td>
 <td valign="top">
-<a href="https://github.com/DibbayajyotiRoy/WhatBroke"><img src="assets/whatbroke.jpg" alt="WhatBroke terminal demo" width="100%"></a><br>
-<b><a href="https://github.com/DibbayajyotiRoy/WhatBroke">WhatBroke</a></b> · TypeScript, MCP<br>
+<a href="https://github.com/DibbayajyotiRoy/WhatBroke?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/whatbroke.jpg" alt="WhatBroke terminal demo" width="100%"></a><br>
+<b><a href="https://github.com/DibbayajyotiRoy/WhatBroke?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">WhatBroke</a></b> · TypeScript, MCP<br>
 AI debugging CLI and MCP server that ranks suspect commits from Git history.
 </td>
 </tr>
@@ -128,4 +129,4 @@ AI debugging CLI and MCP server that ranks suspect commits from Git history.
 
 ---
 
-If my projects save you time, you can [sponsor me on Ko-fi](https://ko-fi.com/dibbayajyotiroy). If you're building something technically difficult, I'm interested.
+If my projects save you time, you can [sponsor me on Ko-fi](https://ko-fi.com/dibbayajyotiroy?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy). If you're building something technically difficult, I'm interested.
