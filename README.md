@@ -21,9 +21,9 @@
 
 <table>
 <tr>
-<td width="72" align="center"><a href="https://spicrawl.com"><img src="assets/spicrawl.png" alt="Spicrawl logo" width="44"></a></td>
-<td><b><a href="https://spicrawl.com">Spicrawl</a></b> · Yupcha Softwares<br>Web scraping API for AI agents. I am the sole engineer: the full product end to end, new features and maintenance.</td>
-<td width="210"><a href="https://spicrawl.com"><img src="assets/spicrawl-app.jpg" alt="Spicrawl: free web scraping API" width="200"></a></td>
+<td width="72" align="center"><a href="https://spicrawl.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/spicrawl.png" alt="Spicrawl logo" width="44"></a></td>
+<td><b><a href="https://spicrawl.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">Spicrawl</a></b> · Yupcha Softwares<br>Web scraping API for AI agents. I am the sole engineer: the full product end to end, new features and maintenance.</td>
+<td width="210"><a href="https://spicrawl.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/spicrawl-app.jpg" alt="Spicrawl: free web scraping API" width="200"></a></td>
 </tr>
 <tr>
 <td align="center"><a href="https://yupcha.com"><img src="assets/yupcha.svg" alt="Yupcha logo" width="44"></a></td>
