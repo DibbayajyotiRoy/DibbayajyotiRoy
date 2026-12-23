@@ -27,7 +27,7 @@
 </tr>
 <tr>
 <td align="center"><a href="https://yupcha.com"><img src="assets/yupcha.svg" alt="Yupcha logo" width="44"></a></td>
-<td colspan="2"><b><a href="https://yupcha.com">Yupcha AI Video Interviewer</a></b> · Founding engineering team<br>Rebuilt a slow STT → LLM → TTS pipeline as real-time speech-to-speech (Pipecat, AWS Bedrock Nova Sonic, LiveKit, WebRTC). 100 concurrent live sessions under load test, 300+ REST APIs.</td>
+<td colspan="2"><b><a href="https://yupcha.com/interviewer">Yupcha AI Video Interviewer</a></b> · Founding engineering team<br>Rebuilt a slow STT → LLM → TTS pipeline as real-time speech-to-speech (Pipecat, AWS Bedrock Nova Sonic, LiveKit, WebRTC). 100 concurrent live sessions under load test, 300+ REST APIs.</td>
 </tr>
 </table>
 
@@ -36,13 +36,13 @@
 <table>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/iamd3vil/blobasaur/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/blobasaur.svg" alt="Blobasaur logo" height="40"></a><br>
+<a href="https://github.com/iamd3vil/blobasaur"><img src="assets/blobasaur.svg" alt="Blobasaur logo" height="40"></a><br>
 <b>Blobasaur</b> · Zerodha<br>
 Redis-protocol blob store on SQLite. Expiry correctness and write-path performance.<br>
 <a href="https://github.com/iamd3vil/blobasaur/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/reductstore/reductstore/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/reductstore.svg" alt="ReductStore logo" height="40"></a><br>
+<a href="https://www.reduct.store"><img src="assets/reductstore.svg" alt="ReductStore logo" height="40"></a><br>
 <b>ReductStore</b><br>
 8 merged PRs in a Rust time-series database: replication compression and observability.<br>
 <a href="https://github.com/reductstore/reductstore/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
@@ -50,13 +50,13 @@ Redis-protocol blob store on SQLite. Expiry correctness and write-path performan
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/facebook/pyrefly/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/pyrefly.svg" alt="Pyrefly logo" height="40"></a><br>
+<a href="https://pyrefly.org"><img src="assets/pyrefly.svg" alt="Pyrefly logo" height="40"></a><br>
 <b>Meta Pyrefly</b><br>
 Fixed a false-positive untyped-import diagnostic (PEP 561) in Meta's Python type checker.<br>
 <a href="https://github.com/facebook/pyrefly/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://github.com/agentrail-co/software-factory/pulls?q=is%3Apr+author%3ADibbayajyotiRoy"><img src="assets/agentrail.png" alt="Agentrail logo" height="40"></a><br>
+<a href="https://agentrail.co"><img src="assets/agentrail.png" alt="Agentrail logo" height="40"></a><br>
 <b>Agentrail</b><br>
 Local-first software factory for AI coding agents. Added the Aider and goose harness drivers and mappers.<br>
 <a href="https://github.com/agentrail-co/software-factory/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
@@ -71,19 +71,19 @@ Local-first software factory for AI coding agents. Added the Aider and goose har
 <td width="50%" valign="top">
 <a href="https://fresco.dibbayajyoti.com/"><img src="assets/fresco.jpg" alt="Fresco wallpaper gallery window" width="100%"></a><br>
 <b><a href="https://github.com/DibbayajyotiRoy/Fresco">Fresco</a></b> · Rust, GTK4<br>
-Linux live wallpaper engine. <b>5.8k users</b> in 147 countries, <b>19k downloads</b>.
+Linux live wallpaper engine. <b>6.7k users</b> in 151 countries, <b>21k downloads</b>.
 </td>
 <td width="50%" valign="top">
 <a href="https://ahtmljs.vercel.app/"><img src="assets/ahtml.jpg" alt="AHTML logo" width="100%"></a><br>
 <b><a href="https://github.com/DibbayajyotiRoy/AHTML">AHTML</a></b> · TypeScript<br>
-Machine-readable HTML: OpenAPI 3.1, JSON-LD, <code>llms.txt</code> and WebMCP from one source. <b>35k npm downloads</b>.
+Machine-readable HTML: OpenAPI 3.1, JSON-LD, <code>llms.txt</code> and WebMCP from one source. <b>45k npm downloads</b>.
 </td>
 </tr>
 <tr>
 <td valign="top">
 <a href="https://royui.dibbayajyoti.com/"><img src="assets/royui.jpg" alt="RoyUI logo" width="100%"></a><br>
 <b><a href="https://github.com/DibbayajyotiRoy/RoyUI">RoyUI</a></b> · React, TypeScript<br>
-Accessible, TypeScript-first React component library on npm.
+Accessible, TypeScript-first React component library. <b>5.3k npm downloads</b>.
 </td>
 <td valign="top">
 <a href="https://github.com/DibbayajyotiRoy/WhatBroke"><img src="assets/whatbroke.jpg" alt="WhatBroke terminal demo" width="100%"></a><br>
