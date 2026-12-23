@@ -40,7 +40,7 @@
 <a href="https://www.reduct.store/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/reductstore.svg" alt="ReductStore logo" height="40"></a><br>
 <b>ReductStore</b><br>
 Time-series database for robotics and industrial IoT, built in Rust by a German company.<br>
-<a href="https://github.com/reductstore/reductstore/pulls?q=is%3Apr+author%3ADibbayajyotiRoy&utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">My pull requests</a>
+<a href="https://github.com/reductstore/reductstore/pulls?q=is%3Apr+author%3ADibbayajyotiRoy&utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">My pull requests</a> · <a href="https://reduct.store">reduct.store</a>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://github.com/iamd3vil/blobasaur?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/blobasaur.svg" alt="Blobasaur logo" height="40"></a><br>
@@ -54,13 +54,13 @@ Redis-protocol blob store on SQLite. Expiry correctness and write-path performan
 <a href="https://agentrail.co/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/agentrail.png" alt="Agentrail logo" height="40"></a><br>
 <b>Agentrail</b><br>
 Local-first software factory for AI coding agents. Added the Aider and goose harness drivers and mappers.<br>
-<a href="https://github.com/agentrail-co/software-factory/pulls?q=is%3Apr+author%3ADibbayajyotiRoy&utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">My pull requests</a>
+<a href="https://github.com/agentrail-co/software-factory/pulls?q=is%3Apr+author%3ADibbayajyotiRoy&utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">My pull requests</a> · <a href="https://agentrail.co">agentrail.co</a>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://pyrefly.org/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/pyrefly.svg" alt="Pyrefly logo" height="40"></a><br>
 <b>Meta Pyrefly</b><br>
 Meta's fast Python type checker and language server, written in Rust.<br>
-<a href="https://github.com/facebook/pyrefly/pulls?q=is%3Apr+author%3ADibbayajyotiRoy&utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">My pull requests</a>
+<a href="https://github.com/facebook/pyrefly/pulls?q=is%3Apr+author%3ADibbayajyotiRoy&utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">My pull requests</a> · <a href="https://pyrefly.org">pyrefly.org</a>
 </td>
 </tr>
 </table>
