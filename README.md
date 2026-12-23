@@ -42,21 +42,21 @@ Redis-protocol blob store on SQLite. Expiry correctness and write-path performan
 <a href="https://github.com/iamd3vil/blobasaur/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://www.reduct.store"><img src="assets/reductstore.svg" alt="ReductStore logo" height="40"></a><br>
+<a href="https://www.reduct.store/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/reductstore.svg" alt="ReductStore logo" height="40"></a><br>
 <b>ReductStore</b><br>
-8 merged PRs in a Rust time-series database: replication compression and observability.<br>
+Time-series database for robotics and industrial IoT, built in Rust by a German company.<br>
 <a href="https://github.com/reductstore/reductstore/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://pyrefly.org"><img src="assets/pyrefly.svg" alt="Pyrefly logo" height="40"></a><br>
+<a href="https://pyrefly.org/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/pyrefly.svg" alt="Pyrefly logo" height="40"></a><br>
 <b>Meta Pyrefly</b><br>
-Fixed a false-positive untyped-import diagnostic (PEP 561) in Meta's Python type checker.<br>
+Meta's fast Python type checker and language server, written in Rust.<br>
 <a href="https://github.com/facebook/pyrefly/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://agentrail.co"><img src="assets/agentrail.png" alt="Agentrail logo" height="40"></a><br>
+<a href="https://agentrail.co/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/agentrail.png" alt="Agentrail logo" height="40"></a><br>
 <b>Agentrail</b><br>
 Local-first software factory for AI coding agents. Added the Aider and goose harness drivers and mappers.<br>
 <a href="https://github.com/agentrail-co/software-factory/pulls?q=is%3Apr+author%3ADibbayajyotiRoy">My pull requests</a>
