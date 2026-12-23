@@ -71,29 +71,25 @@ Local-first software factory for AI coding agents. Added the Aider and goose har
 <tr>
 <td width="50%" valign="top">
 <a href="https://fresco.dibbayajyoti.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/fresco.jpg" alt="Fresco wallpaper gallery window" width="100%"></a><br>
-<b><a href="https://github.com/DibbayajyotiRoy/Fresco?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">Fresco</a></b> · Rust, GTK4<br>
-Linux live wallpaper engine. <b>6.7k users</b> in 151 countries, <b>21k downloads</b>.<br>
-<a href="https://fresco.dibbayajyoti.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">Website</a> · <a href="https://github.com/DibbayajyotiRoy/Fresco?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">GitHub</a>
+<b><a href="https://github.com/DibbayajyotiRoy/Fresco?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">Fresco</a></b> · Rust, GTK4 · <a href="https://fresco.dibbayajyoti.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">Website</a> · <a href="https://github.com/DibbayajyotiRoy/Fresco?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">GitHub</a><br>
+Linux live wallpaper engine. <b>6.7k users</b> in 151 countries, <b>21k downloads</b>.
 </td>
 <td width="50%" valign="top">
 <a href="https://ahtmljs.vercel.app/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/ahtml.jpg" alt="AHTML logo" width="100%"></a><br>
-<b><a href="https://github.com/DibbayajyotiRoy/AHTML?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">AHTML</a></b> · TypeScript<br>
-Machine-readable HTML: OpenAPI 3.1, JSON-LD, <code>llms.txt</code> and WebMCP from one source. <b>45k npm downloads</b>.<br>
-<a href="https://ahtmljs.vercel.app/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">Website</a> · <a href="https://github.com/DibbayajyotiRoy/AHTML?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">GitHub</a>
+<b><a href="https://github.com/DibbayajyotiRoy/AHTML?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">AHTML</a></b> · TypeScript · <a href="https://ahtmljs.vercel.app/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">Website</a> · <a href="https://github.com/DibbayajyotiRoy/AHTML?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">GitHub</a><br>
+Machine-readable HTML: OpenAPI 3.1, JSON-LD, <code>llms.txt</code> and WebMCP from one source. <b>45k npm downloads</b>.
 </td>
 </tr>
 <tr>
 <td valign="top">
 <a href="https://royui.dibbayajyoti.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/royui.jpg" alt="RoyUI logo" width="100%"></a><br>
-<b><a href="https://github.com/DibbayajyotiRoy/RoyUI?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">RoyUI</a></b> · React, TypeScript<br>
-Accessible, TypeScript-first React component library. <b>5.3k npm downloads</b>.<br>
-<a href="https://royui.dibbayajyoti.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">Website</a> · <a href="https://github.com/DibbayajyotiRoy/RoyUI?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">GitHub</a>
+<b><a href="https://github.com/DibbayajyotiRoy/RoyUI?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">RoyUI</a></b> · React, TypeScript · <a href="https://royui.dibbayajyoti.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">Website</a> · <a href="https://github.com/DibbayajyotiRoy/RoyUI?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">GitHub</a><br>
+Accessible, TypeScript-first React component library. <b>5.3k npm downloads</b>.
 </td>
 <td valign="top">
 <a href="https://github.com/DibbayajyotiRoy/WhatBroke?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/whatbroke.jpg" alt="WhatBroke terminal demo" width="100%"></a><br>
-<b><a href="https://github.com/DibbayajyotiRoy/WhatBroke?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">WhatBroke</a></b> · TypeScript, MCP<br>
-AI debugging CLI and MCP server that ranks suspect commits from Git history.<br>
-<a href="https://github.com/DibbayajyotiRoy/WhatBroke?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">GitHub</a>
+<b><a href="https://github.com/DibbayajyotiRoy/WhatBroke?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">WhatBroke</a></b> · TypeScript, MCP · <a href="https://github.com/DibbayajyotiRoy/WhatBroke?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">GitHub</a><br>
+AI debugging CLI and MCP server that ranks suspect commits from Git history.
 </td>
 </tr>
 </table>
