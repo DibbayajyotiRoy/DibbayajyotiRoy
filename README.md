@@ -75,8 +75,8 @@ Meta's fast Python type checker and language server, written in Rust.<br>
 Linux live wallpaper engine. <b>6.7k users</b> in 151 countries, <b>21k downloads</b>.
 </td>
 <td width="50%" valign="top">
-<a href="https://ahtmljs.vercel.app/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/ahtml.jpg" alt="AHTML logo" width="100%"></a><br>
-<b><a href="https://github.com/DibbayajyotiRoy/AHTML?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">AHTML</a></b> · TypeScript · <a href="https://ahtmljs.vercel.app/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">Website</a> · <a href="https://github.com/DibbayajyotiRoy/AHTML?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">GitHub</a><br>
+<a href="https://ahtml.dibbayajyoti.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy"><img src="assets/ahtml.jpg" alt="AHTML logo" width="100%"></a><br>
+<b><a href="https://github.com/DibbayajyotiRoy/AHTML?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">AHTML</a></b> · TypeScript · <a href="https://ahtml.dibbayajyoti.com/?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">Website</a> · <a href="https://github.com/DibbayajyotiRoy/AHTML?utm_source=github&utm_medium=profile_readme&utm_campaign=dibbayajyotiroy">GitHub</a><br>
 Machine-readable HTML: OpenAPI 3.1, JSON-LD, <code>llms.txt</code> and WebMCP from one source. <b>45k npm downloads</b>.
 </td>
 </tr>
